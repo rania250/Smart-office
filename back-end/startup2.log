@@ -1,0 +1,107 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< com.example:AppSpring >------------------------
+[INFO] Building AppSpring 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.0.1:run (default-cli) > test-compile @ AppSpring >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ AppSpring ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ AppSpring ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ AppSpring ---
+[INFO] skip non existing resourceDirectory C:\Users\rania\OneDrive\Desktop\tout\Stage\AppSpring\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ AppSpring ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:4.0.1:run (default-cli) < test-compile @ AppSpring <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.0.1:run (default-cli) @ AppSpring ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.1)
+
+2026-01-18T13:26:28.991+01:00  INFO 30804 --- [AppSpring] [  restartedMain] c.e.AppSpring.AppSpringApplication       : Starting AppSpringApplication using Java 24.0.2 with PID 30804 (C:\Users\rania\OneDrive\Desktop\tout\Stage\AppSpring\target\classes started by rania in C:\Users\rania\OneDrive\Desktop\tout\Stage\AppSpring)
+2026-01-18T13:26:28.995+01:00  INFO 30804 --- [AppSpring] [  restartedMain] c.e.AppSpring.AppSpringApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-01-18T13:26:29.041+01:00  INFO 30804 --- [AppSpring] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-01-18T13:26:29.041+01:00  INFO 30804 --- [AppSpring] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-01-18T13:26:29.565+01:00  INFO 30804 --- [AppSpring] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-18T13:26:29.618+01:00  INFO 30804 --- [AppSpring] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 39 ms. Found 2 JPA repository interfaces.
+2026-01-18T13:26:29.998+01:00  INFO 30804 --- [AppSpring] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-01-18T13:26:30.013+01:00  INFO 30804 --- [AppSpring] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-18T13:26:30.013+01:00  INFO 30804 --- [AppSpring] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-01-18T13:26:30.044+01:00  INFO 30804 --- [AppSpring] [  restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1002 ms
+2026-01-18T13:26:30.158+01:00  INFO 30804 --- [AppSpring] [  restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-01-18T13:26:30.194+01:00  INFO 30804 --- [AppSpring] [  restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.0.Final
+2026-01-18T13:26:30.560+01:00  INFO 30804 --- [AppSpring] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-18T13:26:30.586+01:00  INFO 30804 --- [AppSpring] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-01-18T13:26:30.723+01:00  INFO 30804 --- [AppSpring] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:smartoffice user=SA
+2026-01-18T13:26:30.724+01:00  INFO 30804 --- [AppSpring] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-01-18T13:26:30.742+01:00  WARN 30804 --- [AppSpring] [  restartedMain] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-18T13:26:30.762+01:00  INFO 30804 --- [AppSpring] [  restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:smartoffice]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: SMARTOFFICE/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-18T13:26:31.436+01:00  INFO 30804 --- [AppSpring] [  restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: drop table if exists bookings cascade 
+Hibernate: drop table if exists rooms cascade 
+Hibernate: create table bookings (end_time timestamp(6) not null, id bigint generated by default as identity, room_id bigint not null, start_time timestamp(6) not null, user_name varchar(255) not null, primary key (id))
+Hibernate: create table rooms (capacity integer not null, id bigint generated by default as identity, equipment varchar(255), name varchar(255) not null, primary key (id))
+Hibernate: alter table if exists bookings add constraint FKrgoycol97o21kpjodw1qox4nc foreign key (room_id) references rooms
+2026-01-18T13:26:31.479+01:00  INFO 30804 --- [AppSpring] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-18T13:26:31.549+01:00  INFO 30804 --- [AppSpring] [  restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-18T13:26:32.249+01:00  WARN 30804 --- [AppSpring] [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-18T13:26:32.264+01:00  INFO 30804 --- [AppSpring] [  restartedMain] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page template: index
+2026-01-18T13:26:32.550+01:00  WARN 30804 --- [AppSpring] [  restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2026-01-18T13:26:32.552+01:00  INFO 30804 --- [AppSpring] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: drop table if exists bookings cascade 
+Hibernate: drop table if exists rooms cascade 
+2026-01-18T13:26:32.559+01:00  WARN 30804 --- [AppSpring] [  restartedMain] o.s.b.f.support.DisposableBeanAdapter    : Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: La base de donnÚes est dÚjÓ fermÚe (pour dÚsactiver la fermeture automatique Ó l'arrÛt de la VM, ajoutez "; DB_CLOSE_ON_EXIT = FALSE" Ó l'URL db)
+Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-240]
+2026-01-18T13:26:32.560+01:00  INFO 30804 --- [AppSpring] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-01-18T13:26:32.561+01:00  INFO 30804 --- [AppSpring] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-01-18T13:26:32.569+01:00  INFO 30804 --- [AppSpring] [  restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-01-18T13:26:32.582+01:00 ERROR 30804 --- [AppSpring] [  restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8081 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8081 or configure this application to listen on another port.
+
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.791 s
+[INFO] Finished at: 2026-01-18T13:26:32+01:00
+[INFO] ------------------------------------------------------------------------
